@@ -32,6 +32,9 @@ I strongly recommend Ken Robertson for his exemplary brokerage services. After m
 **Ryan Rieches, 1031 exchange client** (email, Oct 18 2026; approved for marketing use Oct 19 2026; "guide" corrected to "guided" per his "feel free to edit")
 Ken's counsel was invaluable during my 1031 exchange. I had no previous experience with this transaction and he expertly guided me through the process and helped evaluate all my options, vetting investments and ultimately finding the perfect solution. I highly recommend him as a real estate advisor and appreciate his expertise.
 
+**Sharmaine Browne, The Shoe Cellar, Laguna Beach** (testimonial graphic supplied by Ken, Dec 2026)
+Ken's commitment to his clients goes well beyond the real estate transaction. When a severe storm damaged our building and threatened our inventory, Ken immediately stepped in, connected us with ownership, came to the property and helped coordinate the emergency response. His responsiveness and genuine concern for our business helped us avoid what could have been a disaster. I'm incredibly grateful to have someone like Ken in our corner.
+
 ## Not used on the site
 
 **Chris Marquis, CEO, Pacifica Hotel Company, Monarch Beach**
