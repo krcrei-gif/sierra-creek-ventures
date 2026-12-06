@@ -29,7 +29,7 @@ I wish more realtors were like Ken—ethical, experienced, and smart. He sold my
 **Nawang Sherpa, Owner, Tibet Handicrafts**
 I strongly recommend Ken Robertson for his exemplary brokerage services. After multiple unsuccessful attempts to find a suitable, affordable property near Forest Avenue in Laguna Beach, my brother and I engaged Ken, and he promptly identified and secured the property at 1417 South Coast Highway. Ken managed all aspects of the transaction with efficiency and professionalism – documentation, insurance considerations, and building requirements. His thorough approach, attention to detail, and local market knowledge ensured a smooth, seamless process. We sincerely appreciate his assistance.
 
-**Ryan Rieches, 1031 exchange client** (email, Oct 18 2026; approved for marketing use Oct 19 2026; "guide" corrected to "guided" per his "feel free to edit")
+**Ryan Rieches, Founding Partner, BrandingBusiness** (email, Oct 18 2026; approved for marketing use Oct 19 2026; "guide" corrected to "guided" per his "feel free to edit")
 Ken's counsel was invaluable during my 1031 exchange. I had no previous experience with this transaction and he expertly guided me through the process and helped evaluate all my options, vetting investments and ultimately finding the perfect solution. I highly recommend him as a real estate advisor and appreciate his expertise.
 
 **Sharmaine Browne, The Shoe Cellar, Laguna Beach** (testimonial graphic supplied by Ken, Dec 2026)
