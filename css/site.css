@@ -206,3 +206,21 @@ p.areas { margin: 0; padding: 18px 0 24px; border-top: 1px solid rgba(255,255,25
 .prose.post figure { margin: 8px 0 0; }
 .prose.post figure img { width: 100%; border-radius: 2px; }
 .prose.post figcaption { font-size: 0.9rem; color: var(--moss); margin-top: 6px; }
+
+/* ---------- positioning update (Dec 2026) ---------- */
+.lede p.motto { margin-top: 18px; color: #f4f2ec; font-size: clamp(0.98rem, 1.3vw, 1.08rem); }
+.actions .plain a { color: #fff; text-decoration: underline; text-decoration-color: var(--shallows); text-underline-offset: 4px; }
+.actions .plain a:hover { color: var(--shallows); }
+p.areas a { color: #f4f2ec; text-decoration: none; }
+p.areas a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--shallows); text-underline-offset: 4px; }
+p.areas span { color: var(--shallows); }
+.ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 40px; margin-top: 30px; border-top: 1px solid var(--stone); padding-top: 26px; }
+.ways h3 { font-size: 1.4rem; line-height: 1.25; }
+.ways p { margin: 10px 0 0; color: var(--moss); }
+.ways p:last-child { margin-top: 14px; }
+.band h3.sub { margin: 34px 0 6px; font-family: var(--body); font-weight: 500; font-size: 0.95rem; color: var(--moss); }
+.band .plainlist { margin-top: 26px; }
+@media (max-width: 860px) { .ways { grid-template-columns: 1fr; gap: 22px; } }
+@media (max-width: 760px) {
+  .topbar nav { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 10px 12px; width: 100%; max-width: 520px; font-size: 0.9rem; }
+}
