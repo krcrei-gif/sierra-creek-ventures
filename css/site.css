@@ -243,3 +243,9 @@ p.areas span { color: var(--shallows); }
   .js-menu .topbar nav a[aria-current="page"] { text-decoration: none; color: var(--shallows); }
 }
 @media (prefers-reduced-motion: reduce) { .menu-toggle .bars::before, .menu-toggle .bars::after { transition: none; } }
+
+/* larger wordmark (Dec 2026) */
+.wordmark img { height: 25px; }
+@media (max-width: 900px) { .wordmark img { height: 22px; } .js-menu .topbar { column-gap: 16px; flex-wrap: wrap; } .js-menu .menu-toggle { padding-left: 8px; } }
+@media (max-width: 384px) { .wordmark img { height: 20px; } }
+@media (max-width: 370px) { .wordmark img { height: 18px; } .js-menu .menu-toggle .label { display: none; } }
