@@ -44,3 +44,27 @@
   window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(draw, 120); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
 })();
+
+// Phone menu: a Menu button that opens the page list.
+(function () {
+  var bar = document.querySelector('.topbar');
+  var nav = bar && bar.querySelector('nav');
+  if (!nav) return;
+  document.documentElement.classList.add('js-menu');
+  if (!nav.id) nav.id = 'site-nav';
+  var b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'menu-toggle';
+  b.setAttribute('aria-controls', nav.id);
+  b.setAttribute('aria-expanded', 'false');
+  b.innerHTML = '<span class="label">Menu</span><span class="bars" aria-hidden="true"></span>';
+  bar.insertBefore(b, nav);
+  b.addEventListener('click', function () {
+    var open = bar.classList.toggle('menu-open');
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    b.querySelector('.label').textContent = open ? 'Close' : 'Menu';
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && bar.classList.contains('menu-open')) { b.click(); b.focus(); }
+  });
+})();
